@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "VULMS Auto-Fill",
+  "version": "1.0",
+  "description": "Automatically fills and submits VULMS login form",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["https://vulms.vu.edu.pk/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://vulms.vu.edu.pk/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+    
+  }
+  
+}
